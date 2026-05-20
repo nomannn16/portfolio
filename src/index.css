@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background-color: #0B0B0F;
+  color: #FFFFFF;
+  font-family: 'Space Grotesk', 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+  
+  .glass-dark {
+    @apply bg-black/40 backdrop-blur-xl border border-white/10;
+  }
+
+  .glow-orange {
+    box-shadow: 0 0 20px rgba(255, 107, 0, 0.3);
+  }
+
+  .text-glow {
+    text-shadow: 0 0 10px rgba(255, 107, 0, 0.5);
+  }
+
+  .neon-glow-orange {
+    box-shadow: 0 0 20px rgba(255, 107, 0, 0.4), 0 0 40px rgba(255, 107, 0, 0.2);
+    border-color: rgba(255, 107, 0, 0.5);
+  }
+
+  .btn-primary {
+    @apply px-8 py-3 bg-primary text-white font-bold rounded-full transition-all duration-300 hover:scale-105 active:scale-95 glow-orange;
+  }
+
+  .btn-secondary {
+    @apply px-8 py-3 glass text-white font-bold rounded-full transition-all duration-300 hover:bg-white/20 active:scale-95;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0B0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1F2128;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF6B00;
+}

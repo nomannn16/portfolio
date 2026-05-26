@@ -12,56 +12,56 @@ const InstagramReels = () => {
       handle: '@nomannn16', 
       videoUrl: 'https://www.instagram.com/reel/DTu7zzUDMJb/',
       previewUrl: 'https://assets.mixkit.io/videos/preview/mixkit-taking-photos-from-a-balcony-at-night-40455-preview.mp4',
-      img: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&q=80&w=400' 
+      img: '/thumbnails/reel1.jpg' 
     },
     { 
-      title: 'Cinematic Movement', 
-      handle: '@nomannn16', 
-      videoUrl: 'https://www.instagram.com/reel/DRXWflGkv5v/',
+      title: 'Aesthetic Visuals', 
+      handle: '@ethe.reall2', 
+      videoUrl: 'https://www.instagram.com/reel/DC691v_pS9R/',
       previewUrl: 'https://assets.mixkit.io/videos/preview/mixkit-close-up-of-a-person-with-a-camera-40453-preview.mp4',
-      img: 'https://images.unsplash.com/photo-1485846234645-a62644ef7467?auto=format&fit=crop&q=80&w=400' 
+      img: '/thumbnails/reel2.jpg' 
     },
     { 
       title: 'High Engagement Reel', 
       handle: '@nomannn16', 
       videoUrl: 'https://www.instagram.com/reel/DOT1i1xjAUP/',
       previewUrl: 'https://assets.mixkit.io/videos/preview/mixkit-man-working-with-a-multi-monitor-setup-40452-preview.mp4',
-      img: 'https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&q=80&w=400' 
+      img: '/thumbnails/reel3.jpg' 
     },
     { 
-      title: 'Premium Brand Film', 
-      handle: '@nomannn16', 
-      videoUrl: 'https://www.instagram.com/reel/DTpyOyrkkCy/',
+      title: 'Cinematic Lifestyle', 
+      handle: '@ethe.reall2', 
+      videoUrl: 'https://www.instagram.com/reel/DC3U2M8p2u7/',
       previewUrl: 'https://assets.mixkit.io/videos/preview/mixkit-fashion-model-on-a-yellow-background-40502-preview.mp4',
-      img: 'https://images.unsplash.com/photo-1537832816519-689ad163238b?auto=format&fit=crop&q=80&w=400' 
+      img: '/thumbnails/reel4.jpg' 
     },
     { 
       title: 'Dynamic Storytelling', 
       handle: '@nomannn16', 
       videoUrl: 'https://www.instagram.com/reel/DRC2bbsEqVg/',
       previewUrl: 'https://assets.mixkit.io/videos/preview/mixkit-person-filming-a-video-with-a-mobile-phone-40450-preview.mp4',
-      img: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&q=80&w=400' 
+      img: '/thumbnails/reel5.jpg' 
     },
     { 
-      title: 'Visual Masterpiece', 
-      handle: '@nomannn16', 
-      videoUrl: 'https://www.instagram.com/reel/DYhtVqRRIvg/',
+      title: 'Abstract Motion', 
+      handle: '@ethe.reall2', 
+      videoUrl: 'https://www.instagram.com/reel/DCzv7PJP4R3/',
       previewUrl: 'https://assets.mixkit.io/videos/preview/mixkit-digital-animation-of-a-technological-circuit-41132-preview.mp4',
-      img: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=400' 
+      img: '/thumbnails/reel6.jpg' 
     },
     { 
       title: 'Next-Gen Editing', 
       handle: '@nomannn16', 
       videoUrl: 'https://www.instagram.com/reel/DXrRLLQjF3I/',
       previewUrl: 'https://assets.mixkit.io/videos/preview/mixkit-videographer-filming-a-man-in-a-forest-41135-preview.mp4',
-      img: 'https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&q=80&w=400' 
+      img: '/thumbnails/reel7.jpg' 
     },
     { 
-      title: 'Premium Content', 
-      handle: '@nomannn16', 
-      videoUrl: 'https://www.instagram.com/reel/DMXnZjsyh9f/',
+      title: 'Premium Storytelling', 
+      handle: '@ethe.reall2', 
+      videoUrl: 'https://www.instagram.com/reel/DCvU6h4vR3S/',
       previewUrl: 'https://assets.mixkit.io/videos/preview/mixkit-young-woman-dancing-and-singing-to-music-40503-preview.mp4',
-      img: 'https://images.unsplash.com/photo-1493225255756-d9584f8606e9?auto=format&fit=crop&q=80&w=400' 
+      img: '/thumbnails/reel8.jpg' 
     },
   ];
 

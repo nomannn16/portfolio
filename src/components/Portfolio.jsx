@@ -15,42 +15,42 @@ const Portfolio = () => {
       category: 'YouTube', 
       videoUrl: 'https://youtu.be/LSYqpgw8syc',
       previewUrl: 'https://assets.mixkit.io/videos/preview/mixkit-videographer-filming-a-man-in-a-forest-41135-preview.mp4',
-      img: 'https://img.youtube.com/vi/LSYqpgw8syc/maxresdefault.jpg' 
+      img: '/thumbnails/portfolio1.jpg' 
     },
     { 
       title: 'High-End Cinematic Story', 
       category: 'YouTube', 
       videoUrl: 'https://youtu.be/yCJpbKAevPI',
       previewUrl: 'https://assets.mixkit.io/videos/preview/mixkit-travel-vlog-intro-2882-preview.mp4',
-      img: 'https://img.youtube.com/vi/yCJpbKAevPI/maxresdefault.jpg' 
+      img: '/thumbnails/portfolio2.jpg' 
     },
     { 
       title: 'Premium Brand Story', 
       category: 'Reels', 
       videoUrl: 'https://www.instagram.com/reel/DTpyOyrkkCy/',
       previewUrl: 'https://assets.mixkit.io/videos/preview/mixkit-fashion-model-on-a-yellow-background-40502-preview.mp4',
-      img: 'https://images.unsplash.com/photo-1537832816519-689ad163238b?auto=format&fit=crop&q=80&w=600' 
+      img: '/thumbnails/portfolio3.jpg' 
     },
     { 
       title: 'Abstract Visual Edit', 
       category: 'Shorts', 
       videoUrl: 'https://www.instagram.com/reel/DTu7zzUDMJb/',
       previewUrl: 'https://assets.mixkit.io/videos/preview/mixkit-digital-animation-of-a-technological-circuit-41132-preview.mp4',
-      img: 'https://images.unsplash.com/photo-1461151304267-38535e770d71?auto=format&fit=crop&q=80&w=600' 
+      img: '/thumbnails/portfolio4.jpg' 
     },
     { 
       title: 'Creative Content Strategy', 
       category: 'AI Content', 
       videoUrl: 'https://www.instagram.com/reel/DRXWflGkv5v/',
       previewUrl: 'https://assets.mixkit.io/videos/preview/mixkit-working-with-a-laptop-and-a-tablet-4048-preview.mp4',
-      img: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=600' 
+      img: '/thumbnails/portfolio5.jpg' 
     },
     { 
       title: 'Cinematic Narrative', 
       category: 'Cinematic', 
       videoUrl: 'https://www.instagram.com/reel/DOT1i1xjAUP/',
       previewUrl: 'https://assets.mixkit.io/videos/preview/mixkit-young-woman-dancing-and-singing-to-music-40503-preview.mp4',
-      img: 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&q=80&w=600' 
+      img: '/thumbnails/portfolio6.jpg' 
     },
   ];
 

@@ -29,7 +29,7 @@ const About = () => {
                 className="relative w-64 h-64 sm:w-80 sm:h-80 md:w-96 md:h-96 rounded-full p-2 glass neon-glow-orange overflow-hidden"
               >
                 <motion.img 
-                  src="/src/assets/noman-profile.jpg" 
+                  src="/profile.jpg" 
                   alt="Mohammad Noman"
                   whileHover={{ scale: 1.1 }}
                   transition={{ duration: 0.6 }}

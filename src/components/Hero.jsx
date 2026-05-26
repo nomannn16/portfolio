@@ -62,7 +62,7 @@ const Hero = () => {
               className="relative w-56 h-56 sm:w-64 sm:h-64 md:w-80 md:h-80 lg:w-[450px] lg:h-[450px] rounded-full p-2 glass neon-glow-orange overflow-hidden shadow-[0_0_50px_rgba(255,107,0,0.2)]"
             >
               <motion.img 
-                src="/src/assets/noman-profile.jpg" 
+                src="/profile.jpg" 
                 alt="Mohammad Noman"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
